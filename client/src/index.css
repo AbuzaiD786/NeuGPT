@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+* {
+  font-family: "Outfit", sans-serif;
+}
+@theme{
+  --color-primary: #E6CCFF;
+}
+::-webkit-scrollbar {
+  display: none;
+}
+
+.text-fade {
+  background: linear-gradient(to right, #60a5fa, #34d399, #818cf8, rgba(255, 255, 255, 0));
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.text-sade{
+  background: linear-gradient(to right,rgb(31, 4, 113)  , #1a26a9, #2742ee);
+  
+}
+.text-invert {
+  /* Default text color for light mode */
+  color: black; 
+}
+
+/* Media query for dark mode */
+@media (prefers-color-scheme: dark) {
+  .text-invert {
+    /* Text color for dark mode */
+    color: white; 
+  }
+}
